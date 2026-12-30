@@ -1,0 +1,7 @@
+09:00:01 INFO  robot started
+09:00:05 INFO  battery 98%
+09:01:12 WARN  wheel slip detected
+09:02:30 ERROR motor timeout
+09:02:31 INFO  retry motor
+09:03:10 ERROR motor timeout
+09:04:00 INFO  robot stopped

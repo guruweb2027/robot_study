@@ -1,0 +1,4 @@
+09:00:02 INFO  lidar connected
+09:01:40 WARN  scan delayed
+09:02:29 ERROR scan lost
+09:02:45 INFO  scan recovered

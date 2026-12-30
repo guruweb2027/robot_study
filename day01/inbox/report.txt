@@ -1,0 +1,3 @@
+logs/lidar.log:09:02:29 ERROR scan lost
+logs/robot.log:09:02:30 ERROR motor timeout
+logs/robot.log:09:03:10 ERROR motor timeout

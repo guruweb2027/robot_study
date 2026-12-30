@@ -1,0 +1,12 @@
+# 파이썬이 자동으로 만드는 것
+.venv/
+__pycache__/
+.pytest_cache/
+
+# ROS2 빌드 결과 (5일차부터 생김)
+build/
+install/
+log/
+
+# 비밀 정보
+.env
